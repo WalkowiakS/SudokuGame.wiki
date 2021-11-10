@@ -25,6 +25,6 @@ Vertical flip:
 
 
 ## Shuffling
-The final step in the process in shuffling the rows and columns. Each row/column can only be shuffled within their own block to maintain the integrity of the board. For example, on a 9x9 board rows 1-3 are shuffled with each other, rows 4-6 are shuffled with each other, etc.
+The final step in the process is shuffling the rows and columns. Each row/column can only be shuffled within their own block to maintain the integrity of the board. For example, on a 9x9 board rows 1-3 are shuffled with each other, rows 4-6 are shuffled with each other, etc.
 Row shuffling example:
 ![Shuffle rows](https://github.com/WalkowiakS/SudokuGame/blob/media/WikiImages/ShuffleRows.png)
