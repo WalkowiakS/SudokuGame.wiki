@@ -11,3 +11,8 @@ The game uses a backtracking algorithm to solve the puzzles that are generated. 
 
 
 ## Sudoku Variations
+### Original
+The game currently supports original sudoku boards in sizes 4x4, 9x9, and 16x16
+
+### Jigsaw
+An update is planned to include jigsaw sudoku. Jigsaw sudoku has the same rules as original sudoku but the blocks are random shapes.
